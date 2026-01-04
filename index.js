@@ -9,3 +9,16 @@
 // top or bottom wall, it bounces by reversing its vertical direction.
 // left or right wall, it bounces by reversing its horizontal direction.
 // corner, it bounces by reversing both directions.
+
+function getNextLocation(matrix) {
+  console.log(matrix);
+  // calculate velocity (dr,dc)
+
+  // find the indicies (r1, c1) for the value 1
+  // find the indicies (r2, c2) for the value 2
+  // the velocity is:
+  // dr = r2 - r1;
+  // dc = c2 -c1;
+
+  return matrix;
+}
