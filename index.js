@@ -17,8 +17,6 @@ function getNextLocation(matrix) {
   let c1 = 0;
   let r2 = 0;
   let c2 = 0;
-  let dr = 0;
-  let dc = 0;
 
   // loop through matrix
   for (let row = 0; row < matrix.length; row++) {
@@ -39,8 +37,14 @@ function getNextLocation(matrix) {
 
   // find the indicies (r2, c2) for the value 2
   // the velocity is:
-  dr = r2 - r1;
-  dc = c2 - c1;
+  let dr = r2 - r1;
+  let dc = c2 - c1;
+
+  // predict the ghost position
+  let potR = r2 + dr;
+  let potC = c2 + dc;
+
+  // handle bounce
 
   return matrix;
 }
