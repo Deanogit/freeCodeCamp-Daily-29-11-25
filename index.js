@@ -45,6 +45,15 @@ function getNextLocation(matrix) {
   let potC = c2 + dc;
 
   // handle bounce
+  // check vertical bounce
+  if (potR < 0 || potR >= matrix.length) {
+    dr = -dr; // reverse vertical direction
+  }
 
-  return matrix;
+  // check horizontal bounce
+  if (potC < 0 || potC >= matrix[0].length) {
+    dc = -dc;
+  }
+
+  return [r2 + dr, c2 + dc];
 }
