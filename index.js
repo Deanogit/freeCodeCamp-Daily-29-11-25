@@ -13,6 +13,12 @@
 function getNextLocation(matrix) {
   console.log(matrix);
   // calculate velocity (dr,dc)
+  let r1 = 0;
+  let c1 = 0;
+  let r2 = 0;
+  let c2 = 0;
+  let dr = 0;
+  let dc = 0;
 
   // loop through matrix
   for (let row = 0; row < matrix.length; row++) {
@@ -20,16 +26,21 @@ function getNextLocation(matrix) {
       // find the indicies (r1, c1) for the value 1
       if (matrix[row][col] === 1) {
         // do something here
+        // store r1, c1
+        r1 = row;
+        c1 = col;
       } else if (matrix[row][col] === 2) {
         // do something here
+        r2 = row;
+        c2 = col;
       }
     }
   }
 
   // find the indicies (r2, c2) for the value 2
   // the velocity is:
-  // dr = r2 - r1;
-  // dc = c2 -c1;
+  dr = r2 - r1;
+  dc = c2 - c1;
 
   return matrix;
 }
